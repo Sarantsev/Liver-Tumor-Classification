@@ -1,4 +1,4 @@
-# Liver-Expanded2
+# Liver-Tumor-Classification
 
 Research pipeline for four-phase liver CT. The classifier combines frozen RADAR liver features
 with portal-phase radiomics from a 3D nnU-Net tumour mask and a 2 mm expansion of the largest lesion.
