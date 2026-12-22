@@ -1,0 +1,17 @@
+work/
+data/
+predictions/
+nnunet_env/
+.venv/
+__pycache__/
+*.pyc
+*.nii*
+*.dcm
+*.pth
+*.pt
+*.np[yz]
+*.tar*
+*.csv
+*.log
+.env
+.DS_Store
